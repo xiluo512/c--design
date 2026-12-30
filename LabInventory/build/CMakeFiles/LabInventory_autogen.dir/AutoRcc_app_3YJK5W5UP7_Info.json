@@ -1,0 +1,22 @@
+{
+	"BUILD_DIR" : "D:/couce_design/design/LabInventory/build/LabInventory_autogen",
+	"CMAKE_BINARY_DIR" : "D:/couce_design/design/LabInventory/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/couce_design/design/LabInventory/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "D:/couce_design/design/LabInventory",
+	"CMAKE_SOURCE_DIR" : "D:/couce_design/design/LabInventory",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "D:/couce_design/design/LabInventory/build/LabInventory_autogen/include",
+	"INPUTS" : [ "D:/couce_design/design/LabInventory/resources/sql/schema.sql" ],
+	"LOCK_FILE" : "D:/couce_design/design/LabInventory/build/CMakeFiles/LabInventory_autogen.dir/AutoRcc_app_3YJK5W5UP7_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "app" ],
+	"OUTPUT_CHECKSUM" : "3YJK5W5UP7",
+	"OUTPUT_NAME" : "qrc_app.cpp",
+	"RCC_EXECUTABLE" : "D:/Qt/6.12.1/mingw_64/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "D:/couce_design/design/LabInventory/build/CMakeFiles/LabInventory_autogen.dir/AutoRcc_app_3YJK5W5UP7_Used.txt",
+	"SOURCE" : "D:/couce_design/design/LabInventory/resources/app.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

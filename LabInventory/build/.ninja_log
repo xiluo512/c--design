@@ -1,0 +1,15 @@
+# ninja log v6
+36	726	8203479980841212	LabInventory_autogen/timestamp	7a686b6a72f53519
+36	726	8203479980841212	LabInventory_autogen/mocs_compilation.cpp	7a686b6a72f53519
+36	726	8203479980841212	D:/couce_design/design/LabInventory/build/LabInventory_autogen/timestamp	7a686b6a72f53519
+36	726	8203479980841212	D:/couce_design/design/LabInventory/build/LabInventory_autogen/mocs_compilation.cpp	7a686b6a72f53519
+733	825	8203479982261052	LabInventory_autogen/3YJK5W5UP7/qrc_app.cpp	4ff6677a7d0bef96
+733	825	8203479982261052	D:/couce_design/design/LabInventory/build/LabInventory_autogen/3YJK5W5UP7/qrc_app.cpp	4ff6677a7d0bef96
+861	1001	8203479982745977	CMakeFiles/LabInventory.dir/LabInventory_autogen/3YJK5W5UP7/qrc_app.cpp.obj	b5e11d2d3d105214
+842	3214	8203479982562866	CMakeFiles/LabInventory.dir/src/common/Transaction.cpp.obj	ae002512a11b4041
+825	3521	8203479982388980	CMakeFiles/LabInventory.dir/LabInventory_autogen/mocs_compilation.cpp.obj	d3d16534aa883fa8
+837	3617	8203479982516576	CMakeFiles/LabInventory.dir/src/common/DbManager.cpp.obj	aaf583310135af94
+848	3803	8203479982625617	CMakeFiles/LabInventory.dir/src/common/SchemaInitializer.cpp.obj	1e3ad09ca210093a
+831	4197	8203479982447004	CMakeFiles/LabInventory.dir/src/main.cpp.obj	ba936ad8740ddfe
+855	4257	8203479982690844	CMakeFiles/LabInventory.dir/src/ui/MainWindow.cpp.obj	3f26e243151d1bcd
+4257	4448	8203480016718149	LabInventory.exe	fe27c7986b563cb2

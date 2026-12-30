@@ -1,0 +1,5 @@
+D:/couce_design/design/LabInventory/build/CMakeFiles/LabInventory.dir
+D:/couce_design/design/LabInventory/build/CMakeFiles/edit_cache.dir
+D:/couce_design/design/LabInventory/build/CMakeFiles/rebuild_cache.dir
+D:/couce_design/design/LabInventory/build/CMakeFiles/LabInventory_autogen_timestamp_deps.dir
+D:/couce_design/design/LabInventory/build/CMakeFiles/LabInventory_autogen.dir
